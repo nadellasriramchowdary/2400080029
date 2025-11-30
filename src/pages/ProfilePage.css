@@ -1,0 +1,26 @@
+.profile-container {
+  min-height: 80vh;
+  padding: 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.profile-container h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.profile-card {
+  display: inline-block;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: left;
+  min-width: 300px;
+}
+
+.profile-card p {
+  font-size: 1rem;
+  margin: 10px 0;
+}
